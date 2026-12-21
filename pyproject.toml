@@ -1,0 +1,14 @@
+[project]
+name = "multi-tool-ai-research-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=1.7.1",
+    "langchain-ollama>=1.2.0",
+    "langsmith>=0.18.2",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
