@@ -1,0 +1,14 @@
+Project folder structure
+We'll use modular architecture so you can understand how AI engineering projects are organized.
+
+File	                Responsibility
+main.py	                Application entry point
+config.py	            Environment configuration
+models.py	            LLM initialization
+tools.py	            Search and calculator tools
+schemas.py	            Pydantic schemas
+prompts.py	            System instructions
+middleware.py	        Error handling and monitoring
+agent.py	            Agent creation
+.env	                API keys
+.gitignore	            Protect credentials
