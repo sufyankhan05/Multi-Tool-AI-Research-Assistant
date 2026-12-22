@@ -11,10 +11,12 @@ OLLAMA_MODEL = os.getenv(
 )
 
 
-# GEMINI_MODEL = os.getenv(
-#     "GEMINI_MODEL",
-#     "gemini3.5-flash"
-# )
+GEMINI_MODEL = os.getenv(
+    "GEMINI_MODEL",
+    "gemini-3.5-flash"
+)
+
+
 TAVILY_API_KEY = os.getenv(
     "TAVILY_API_KEY"
 )

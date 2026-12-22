@@ -70,6 +70,7 @@ def display_result(result):
     for source in structured.sources:
         print("-", source)
 
+    print(structured.model_dump_json(indent=4))
 
 def main():
 

@@ -1,4 +1,4 @@
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, ConfigDict
 
 
 #   Validate search arguments
@@ -28,7 +28,12 @@ class CalculatorInput(BaseModel):
 #   Validate the final AI response
 class ResearchResponse(BaseModel):
 
+    model_config = ConfigDict(
+    str_strip_whitespace=True
+    )
+
     answer: str = Field(
+        min_length=1,
         description="Final answer to the user's question."
     )
 
@@ -36,7 +41,7 @@ class ResearchResponse(BaseModel):
         description="Important findings from the research."
     )
 
-    sources: list[str] | None = Field(
+    sources: list[str] = Field(
         description="Exact source URLs returned by search."
     )
 

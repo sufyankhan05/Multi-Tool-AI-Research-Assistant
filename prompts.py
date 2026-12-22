@@ -31,5 +31,5 @@ Your responsibilities:
 10. Return a concise structured final answer.
 
 11. Do not repeatedly call failing tools
-    with identical arguments.
+   with identical arguments.
 """

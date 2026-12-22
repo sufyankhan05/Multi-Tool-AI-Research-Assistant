@@ -1,5 +1,5 @@
 from langchain.agents import create_agent
-
+from langchain.agents.middleware import ModelFallbackMiddleware
 from langchain.agents.structured_output import (
     ToolStrategy
 )
@@ -17,17 +17,18 @@ from middleware import agent_middleware
 
 def create_research_agent():
 
-    llm = get_model()
+    primary, backup = get_model()
+
 
     agent = create_agent(
 
-        model=llm,
+        model=primary,
 
         tools=tools,
 
         system_prompt=SYSTEM_PROMPT,
 
-        middleware=agent_middleware, # Provides execution controls and error handling.
+        middleware=[ModelFallbackMiddleware(backup), *agent_middleware], # Provides execution controls and error handling.
 
         response_format=ToolStrategy(
             ResearchResponse
