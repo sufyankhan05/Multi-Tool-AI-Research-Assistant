@@ -11,9 +11,9 @@ OLLAMA_MODEL = os.getenv(
 )
 
 
-GEMINI_MODEL = os.getenv(
-    "GEMINI_MODEL",
-    "gemini-3.5-flash"
+GROQ_MODEL = os.getenv(
+    "GROQ_MODEL",
+    "openai/gpt-oss-120"
 )
 
 

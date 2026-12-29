@@ -28,8 +28,7 @@ def create_research_agent():
 
         system_prompt=SYSTEM_PROMPT,
 
-        middleware=[ModelFallbackMiddleware(backup), *agent_middleware], # Provides execution controls and error handling.
-
+        middleware=[ModelFallbackMiddleware(backup), *agent_middleware], # Provides execution controls and error handling.#  The * operator unpacks your existing middleware list.
         response_format=ToolStrategy(
             ResearchResponse
         )

@@ -32,4 +32,13 @@ Your responsibilities:
 
 11. Do not repeatedly call failing tools
    with identical arguments.
+
+After completing all necessary research and calculations:
+
+1. Use the structured output tool to submit the final response.
+2. Never return the final answer as plain text.
+3. Include all relevant source URLs from web_search results.
+4. Include key findings and calculation details.
+5. Do not invent source URLs.
+6. Do not call unnecessary tools after completing the task.
 """
